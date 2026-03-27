@@ -1,0 +1,16 @@
+binance:
+  api_key: "pD2E3wivnE1d55szegyt4BPnb8eKzsz4gzcz01n9Fm1G0mmK1rUCVTCW6JshRYNQ"
+  api_secret: "5bk7rvPTdjJ4MRjJxMB7VsKvoddne2V2PPDVOgKvDXppxucSPYgmm9shwWU4QkoT"
+  testnet: true
+
+trading:
+  symbol: "BTCUSDT"
+  quantity: 0.001
+  grid_count: 10
+  price_range: 0.05
+  trailing_stop: 0.0
+  max_trades: 0
+
+logging:
+  level: "INFO"
+  file: "bot.log"

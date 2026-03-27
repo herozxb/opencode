@@ -1,0 +1,16 @@
+binance:
+  api_key: "HvGWfyHHUDeMlasz3C6mXSDc9nc4HLHIHVKkP1kFSF5nBrg6mwDWEKBF1ksX8Jio"       # Get from https://www.binance.com/en/my/settings/api-management
+  api_secret: "X7suUq5Oyh57ileo676e41NI0OWYZ3lbySEqxueKr2ALTH1VOQltdY49PDoX9bAk"
+  testnet: true                 # Set to false only when ready for production!
+
+trading:
+  symbol: "BTCUSDT"            # Trading pair
+  quantity: 0.001              # Amount per grid order (adjust based on account balance)
+  grid_count: 10               # Number of grid levels
+  price_range: 0.05            # 5% range above/below current price
+  trailing_stop: 0.0           # Optional: exit if profit drops by this % (e.g., 0.1 = 10%)
+  max_trades: 0                 # Optional: max total trades (0 = unlimited)
+
+logging:
+  level: "INFO"
+  file: "bot.log"
